@@ -1,0 +1,9 @@
+.DS_Store
+.vscode
+/.env
+/www/*
+/docker/volumes/agents/*
+/docker/volumes/claude/*
+/docker/volumes/opencode/*
+
+!/www/html
